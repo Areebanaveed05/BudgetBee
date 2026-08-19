@@ -1,0 +1,14 @@
+# Flutter
+budgetbee_frontend/.dart_tool/
+budgetbee_frontend/build/
+budgetbee_frontend/.flutter-plugins
+budgetbee_frontend/.flutter-plugins-dependencies
+budgetbee_frontend/.idea/
+
+# Node Backend
+BudgetBee_Backend/node_modules/
+BudgetBee_Backend/.env
+
+# General
+*.log
+.DS_Store
